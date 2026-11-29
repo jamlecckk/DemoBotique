@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = "+254756182585";
+const WHATSAPP_NUMBER = "+254797968959";
 let cart = [];
 
 // Add to Cart
